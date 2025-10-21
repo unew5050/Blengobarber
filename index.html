@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blengo Barber</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+  <img src="barber.jpg" alt="Logo Blengo Barber" class="logo">
+  <h1>Blengo Barber</h1>
+  <p>Style. Précision. Confiance.</p>
+  ...
+</header>
+
+  <main>
+    <section id="services">
+      <h2>Nos Services</h2>
+      <ul>
+        <li>Coupe classique</li>
+        <li>Rasage à l'ancienne</li>
+        <li>Design de barbe</li>
+        <li>Soins capillaires</li>
+      </ul>
+    </section>
+
+    <section id="horaires">
+      <h2>Horaires d'ouverture</h2>
+      <p>Lundi - Samedi : 9h00 - 18h00</p>
+      <p>Dimanche : Fermé</p>
+    </section>
+
+    <section id="galerie">
+      <h2>Galerie</h2>
+      <div class="images">
+        <img src="coupe1.jpeg" alt="Coupe moderne" width="300">
+        <img src="coupe2.png" alt="Design de barbe" width="300">
+        <img src="coupe3.jpg" alt="Salon Blengo Barber" width="300">
+      </div>
+
+      <div class="videos">
+        <h3>Vidéos</h3>
+        <video width="320" controls>
+          <source src="video1.mp4" type="video/mp4">
+          Votre navigateur ne supporte pas la vidéo.
+        </video>
+
+        <video width="320" controls>
+          <source src="video2.mp4" type="video/mp4">
+          Votre navigateur ne supporte pas la vidéo.
+        </video>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <a href="https://wa.me/50934276467" target="_blank" class="whatsapp-btn">
+  📲 Réserver via WhatsApp
+</a>
+      <p>📍 Delmas, Port-au-Prince, Haïti</p>
+      <p>📞 +509 3427-6467</p>
+      <p>📧 blengo.barber@email.com</p>
+
+      <form>
+        <label for="nom">Nom :</label>
+        <input type="text" id="nom" name="nom" required>
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Message :</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Blengo Barber. Tous droits réservés.</p>
+  </footer>
+
+</body>
+</html>
